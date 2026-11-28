@@ -1,7 +1,21 @@
 [project]
-name = "langchain"
+name = "my-langchain-app"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "google-generativeai>=0.8.6",
+    "huggingface-hub>=2.5.0",
+    "langchain>=1.5.2",
+    "langchain-anthropic>=1.7.13",
+    "langchain-core>=1.8.5",
+    "langchain-google-genai>=4.5.3",
+    "langchain-huggingface>=1.3.0",
+    "langchain-openai>=1.8.5",
+    "numpy>=2.5.5",
+    "openai>=3.60.0",
+    "python-dotenv>=1.2.4",
+    "scikit-learn>=1.9.1",
+    "transformers>=5.24.1",
+]
