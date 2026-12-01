@@ -1,11 +1,11 @@
 from langchain_openai import ChatOpenAI
-from langchain_openai import ChatOpenAI
+from langchain_google_genai import ChatGoogleGenerativeAI
 from dotenv import load_dotenv
 import streamlit as st
 from langchain_core.prompts import PromptTemplate,load_prompt
 
 load_dotenv()
-model = ChatOpenAI()
+model = ChatGoogleGenerativeAI(model="gemini-3.8-flash")
 
 st.header('Reasearch Tool')
 
@@ -27,3 +27,8 @@ if st.button('Summarize'):
         'length_input':length_input
     })
     st.write(result.content)
+# user_input=st.text_input('enter your prompt')
+# if st.button('Summarize'):
+#     result=model.invoke(user_input)
+#     st.write(result.content)
+
