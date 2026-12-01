@@ -27,6 +27,8 @@ if st.button('Summarize'):
         'length_input':length_input
     })
     st.write(result.content)
+
+    
 # user_input=st.text_input('enter your prompt')
 # if st.button('Summarize'):
 #     result=model.invoke(user_input)
